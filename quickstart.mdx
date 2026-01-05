@@ -1,0 +1,122 @@
+---
+title: Getting Started with Lê Bá Huy
+description: Set up your account and create your first documentation project in minutes to begin organizing your project docs.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have the following:
+
+<Callout kind="info">
+- A modern web browser (Chrome, Firefox, Safari, or Edge)
+- An email address for account verification
+- Optional: A GitHub account for seamless project imports
+</Callout>
+
+These requirements keep setup simple and fast.
+
+## Create Your Account and Log In
+
+Follow these steps to register and access your dashboard.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="monitor">
+    Navigate to `https://dashboard.example.com` and click **Sign Up**.
+  </Step>
+  <Step title="Register" icon="user-plus">
+    Enter your email, create a strong password, and verify your email via the confirmation link.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the dashboard, enter your credentials, and complete two-factor authentication if enabled.
+  </Step>
+</Steps>
+
+You now have access to your personalized documentation workspace.
+
+## Create a New Documentation Space
+
+Organize your project docs in dedicated spaces.
+
+<Steps>
+  <Step title="Start a New Space" icon="plus">
+    From the dashboard, click **New Space** and name it (e.g., "My Project Docs").
+  </Step>
+  <Step title="Configure Basics" icon="settings">
+    Select a template (e.g., "Software Project") and set visibility (private or public).
+  </Step>
+  <Step title="Save and Enter" icon="check-circle">
+    Click **Create**. You land in the editor interface.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Spaces act like isolated wikis for different projects or teams.
+</Callout>
+
+## Import Initial Project Files
+
+Bring in your existing docs or code quickly. Choose your preferred method.
+
+<Tabs>
+  <Tab title="GitHub Import" icon="github">
+    <Steps>
+      <Step title="Connect Repository">
+        Paste your repo URL: `https://github.com/yourusername/my-project-docs.git`.
+      </Step>
+      <Step title="Sync Files">
+        Select branches and click **Import**. Files appear in the sidebar.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Direct Upload" icon="upload">
+    ```bash
+    # Prepare your docs folder
+    zip -r project-docs.zip ./docs/
+    ```
+    Drag and drop the ZIP or select files via the uploader.
+  </Tab>
+  <Tab title="CLI Tool" icon="terminal">
+    Install the CLI and push files:
+    <CodeGroup tabs="npm,yarn">
+    ````bash
+    npm install -g leba-huy-cli
+    leba-huy init --space "My Project Docs"
+    leba-huy push ./docs/
+    ````
+    ````bash
+    yarn global add leba-huy-cli
+    leba-huy init --space "My Project Docs"
+    leba-huy push ./docs/
+    ````
+    </CodeGroup>
+  </Tab>
+</Tabs>
+
+## Basic Interface Tour
+
+Explore the main areas:
+
+<Columns cols={3}>
+  <Card title="Sidebar" icon="sidebar" href="#">
+    Navigation to pages, spaces, and settings.
+  </Card>
+  <Card title="Editor" icon="edit-3" href="#">
+    Real-time MDX editor with live preview.
+  </Card>
+  <Card title="Preview" icon="eye" href="#">
+    Split or full-screen view of rendered docs.
+  </Card>
+</Columns>
+
+## Next Steps
+
+<Expandable title="Need more help?" default-open="true">
+  Dive deeper with these resources:
+  - Customize themes and add custom domains
+  - Collaborate with team members
+  - Export or integrate with CI/CD pipelines
+</Expandable>
+
+<Callout kind="success">
+  Congratulations! You've set up your first Lê Bá Huy space. Start editing pages to organize your project documentation.
+</Callout>

@@ -1,0 +1,137 @@
+---
+title: Welcome to Lê Bá Huy Documentation
+description: An overview of the Lê Bá Huy documentation space, its purpose for organizing project documentation, and quick navigation to get started.
+---
+
+## Overview
+
+Welcome to the Lê Bá Huy documentation space. You use this platform to organize, manage, and publish all your project documentation in one centralized location. It supports MDX for rich, interactive pages with components like cards, steps, and tabs. Our mission is to simplify documentation workflows so you focus on your projects.
+
+<Callout kind="info">
+  This space scales with your needs, from small personal projects to large team collaborations.
+</Callout>
+
+## Key Features
+
+Lê Bá Huy provides powerful tools for documentation management. Explore these core capabilities:
+
+<Columns cols={3}>
+  <Card title="Interactive Components" icon="components" href="#components">
+    Build engaging docs with `<Callout>`, `<Steps>`, and `<Tabs>` for better user experience.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#version-control">
+    Track changes with Git integration and changelog components.
+  </Card>
+  <Card title="Custom Branding" icon="palette" href="#branding">
+    Apply your brand color `#3B82F6` across themes and styles.
+  </Card>
+</Columns>
+
+## Quick Start
+
+Get up and running in minutes. Follow these steps to create your first documentation page.
+
+<Steps>
+  <Step title="Create a New Page" icon="file-plus">
+    Navigate to your docs folder and add a new `.mdx` file, like `introduction.mdx`.
+
+    ```bash
+    mkdir docs
+    touch docs/introduction.mdx
+    ```
+  </Step>
+  <Step title="Add Frontmatter" icon="edit-3">
+    Start every page with YAML frontmatter for title and description.
+
+````yaml
+---
+title: Your Page Title
+description: Brief page summary.
+---
+````
+  </Step>
+  <Step title="Use Components" icon="puzzle">
+    Insert JSX components like `<Card>` for structure.
+
+    <CodeGroup tabs="MDX,JSX">
+```mdx
+<Card title="Feature" icon="star" href="/">
+  Engaging content.
+</Card>
+```
+```jsx
+const Card = ({ title }) => <div>{title}</div>;
+```
+    </CodeGroup>
+  </Step>
+  <Step title="Preview and Deploy" icon="eye">
+    Run your dev server and deploy changes.
+
+    ```bash
+    npm run dev
+    npm run build
+    ```
+  </Step>
+</Steps>
+
+## Navigation Guide
+
+Understand the documentation structure to find what you need quickly.
+
+<Tabs>
+  <Tab title="Main Sections" icon="layout">
+    - **Introduction**: Current page for overview.
+    - **Quickstart**: Hands-on setup guide.
+    - **Authentication**: API and access management.
+    - **Changelog**: Release history.
+  </Tab>
+  <Tab title="Advanced Topics" icon="book-open">
+    Use sidebar navigation for:
+    - Configuration options.
+    - API references with `<Request>` and `<Response>`.
+    - FAQs via `<ExpandableGroup>`.
+  </Tab>
+</Tabs>
+
+<Expandable title="Full Site Map" default-open="false">
+
+```
+introduction.mdx
+├── quickstart.mdx
+├── authentication.mdx
+├── configuration.mdx
+└── changelog.mdx
+```
+
+</Expandable>
+
+## Brand Guidelines
+
+Maintain consistency with Lê Bá Huy branding.
+
+<Callout kind="tip" style="--brand-color: #3B82F6;">
+  Primary color: `#3B82F6`. Use it for accents, links, and buttons. Define in your CSS:
+
+````css
+:root {
+  --brand-color: #3B82F6;
+}
+
+a {
+  color: var(--brand-color);
+}
+````
+</Callout>
+
+## Next Steps
+
+Ready to dive deeper? Choose your path:
+
+<Columns cols={2}>
+  <Card title="Start Building" icon="rocket" href="/quickstart">
+    Follow the quickstart for your first project.
+  </Card>
+  <Card title="Explore Components" icon="puzzle" href="#components">
+    Learn advanced components and layouts.
+  </Card>
+</Columns>

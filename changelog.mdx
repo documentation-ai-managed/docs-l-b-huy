@@ -1,0 +1,175 @@
+---
+title: Changelog
+description: Track the latest updates, new features, and improvements in Lê Bá Huy to stay informed about platform changes.
+---
+
+## Recent Updates
+
+Stay current with Lê Bá Huy by reviewing the latest releases. You receive new features, performance enhancements, and bug fixes to improve your documentation experience. Each release includes detailed notes on changes.
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Added real-time collaboration for teams, allowing multiple users to edit documents simultaneously with live cursors and conflict resolution.
+- Introduced customizable themes with your brand color `#3B82F6` support for headers, links, and accents.
+
+## Improvements
+
+- Enhanced search functionality with fuzzy matching and full-text indexing for faster results across all pages.
+
+## Bug Fixes
+
+- Resolved rendering issues with nested code blocks in MDX components.
+- Fixed keyboard navigation in expandable sections on mobile devices.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Integrated Mermaid diagram support directly in code blocks without JSX components.
+- Added export options for PDF and Markdown from any documentation page.
+
+## Improvements
+
+- Optimized page load times by 40% through lazy-loading images and components.
+- Improved accessibility with better ARIA labels on all interactive elements like tabs and steps.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Launched core MDX documentation engine with components like `<Callout>`, `<Steps>`, and `<CodeGroup>`.
+- Built-in support for YAML frontmatter parsing and validation.
+
+## Breaking Changes
+
+- Updated attribute syntax to require double quotes for strings, e.g., `title="Text"`.
+
+## Initial Setup
+
+- Complete documentation space creation with default templates.
+
+</Update>
+
+## Upcoming Roadmap
+
+Discover what's next for Lê Bá Huy. These features prioritize user feedback for better organization and management of your project docs.
+
+<Columns cols={3}>
+
+<Card title="AI-Powered Search" icon="search" href="/docs/ai-features">
+
+Leverage natural language queries to find content instantly.
+
+</Card>
+
+<Card title="Version Control Integration" icon="git-branch" href="/docs/version-control">
+
+Seamless GitHub sync for collaborative editing.
+
+</Card>
+
+<Card title="Advanced Analytics" icon="bar-chart-3" href="/docs/analytics">
+
+Track page views and engagement metrics.
+
+</Card>
+
+</Columns>
+
+<Callout kind="tip">
+
+Check this changelog regularly or subscribe to notifications in your account settings to never miss an update. You can also follow [GitHub releases](https://github.com/lebahuy/docs/releases) for detailed commit history.
+
+</Callout>
+
+## How to Upgrade
+
+Follow these steps to update your Lê Bá Huy instance to the latest version.
+
+<Steps>
+
+<Step title="Check Your Version" icon="info">
+
+Run the version check command or visit your dashboard at `https://dashboard.example.com/settings`.
+
+````bash
+leba-huy version
+````
+
+Expected output: `v1.2.0` or higher.
+
+</Step>
+
+<Step title="Backup Data" icon="database">
+
+Export your documentation space.
+
+<CodeGroup tabs="CLI,Web">
+
+````bash
+leba-huy export --space my-docs --format json
+````
+
+````javascript
+// Web API example
+const response = await fetch('https://api.example.com/v1/spaces/my-docs/export', {
+  method: 'POST',
+  headers: { 'Authorization': `Bearer ${YOUR_API_KEY}` }
+});
+````
+
+</CodeGroup>
+
+</Step>
+
+<Step title="Install Update" icon="download">
+
+Use your preferred package manager.
+
+<Tabs>
+
+<Tab title="npm" icon="package">
+
+````bash
+npm update leba-huy
+````
+
+</Tab>
+
+<Tab title="Docker" icon="docker">
+
+````bash
+docker pull leba-huy/docs:latest
+docker-compose up -d
+````
+
+</Tab>
+
+</Tabs>
+
+</Step>
+
+<Step title="Verify" icon="check-circle">
+
+Test core components like `<Update>` and Mermaid diagrams.
+
+```mermaid
+graph TD
+    A[Old Version] --> B[Update]
+    B --> C[New Features]
+    C --> D[Production Ready]
+```
+
+</Step>
+
+</Steps>
+
+## Stay Informed
+
+You benefit from transparent updates. Review past changes anytime and contribute feedback via the [feedback form](https://dashboard.example.com/feedback). The roadmap evolves based on community input.
